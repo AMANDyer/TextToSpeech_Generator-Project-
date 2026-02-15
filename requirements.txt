@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+gtts
+edge-tts
+redis
+python-multipart
+streamlit
+requests
